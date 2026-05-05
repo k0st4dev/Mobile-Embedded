@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <!-- Weather & Forecast -->
+    <string name="city_format">City: %s</string>
+    <string name="weather_format">Weather: %s</string>
+    <string name="temp_format">Temp: %.1f °C</string>
+    <string name="embedded_temp_format">Embedded temp: %.1f °C</string>
+    <string name="date_not_available">Date: N/A</string>
+    <string name="weather_not_available">Weather: N/A</string>
+    <string name="temp_not_available">Temp: N/A</string>
+
+    <!-- Bluetooth -->
+    <string name="bt_status_disabled">BT: Disabled</string>
+    <string name="bt_required_message">Bluetooth is required to connect to the device.</string>
+    <string name="bt_permission_required_message">Bluetooth permissions are necessary to find and connect to devices.</string>
+    <string name="bt_status_not_supported">BT: Not Supported</string>
+    <string name="bt_permission_missing_connect">Missing BLUETOOTH_CONNECT permission</string>
+    <string name="bt_no_paired_devices">No paired devices found</string>
+    <string name="bt_unknown_device">Unknown</string>
+    <string name="bt_select_device_title">Select Bluetooth Device</string>
+    <string name="cancel">Cancel</string>
+    <string name="bt_status_connecting">Connecting to: %s…</string>
+    <string name="bt_status_connected">Connected: %s</string>
+    <string name="bt_status_connection_failed">Connection Failed</string>
+    <string name="bt_status_disconnected">BT: Disconnected</string>
+
+</resources>
